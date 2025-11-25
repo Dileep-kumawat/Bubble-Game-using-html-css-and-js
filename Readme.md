@@ -13,7 +13,7 @@ Beat the timer, match the target number, and set a new high score!
 
 ## 🔗 Live Demo
 
-🔴 **[]()**
+🔴 **[https://dileep-kumawat.github.io/Bubble-Game-using-html-css-and-js/](https://dileep-kumawat.github.io/Bubble-Game-using-html-css-and-js/)**
 
 ---
 
@@ -94,7 +94,7 @@ Clean, mobile-friendly layout using CSS flexbox.
 Clone the repository:
 
 ```bash
-git clone 
+git clone https://github.com/Dileep-kumawat/Bubble-Game-using-html-css-and-js.git
 ```
 
 Open `index.html` in any browser : no server needed.
